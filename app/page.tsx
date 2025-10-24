@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { Download, Loader2, Copy, Check, FileText, Github } from 'lucide-react';
+import { Download, Loader2, Copy, Check, FileText } from 'lucide-react';
 import LatexEditor from '@/components/LatexEditor';
 import LatexPreview from '@/components/LatexPreview';
 import ThemeToggle from '@/components/ThemeToggle';
@@ -175,7 +175,7 @@ export default function Home() {
             <button
               onClick={handleConvert}
               disabled={isConverting || !latex.trim()}
-              className="w-full py-3 bg-primary hover:bg-primary/90 text-primary-foreground rounded-lg font-semibold transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
+              className="w-full py-3 bg-primary hover:bg-primary/90 text-white  rounded-lg font-semibold transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2"
               aria-label={isConverting ? 'Converting LaTeX to Word' : 'Convert LaTeX to Word'}
               title="Convert to Word (Ctrl+Enter)"
             >

@@ -79,7 +79,7 @@ export default function HistoryPanel({ onSelectLatex }: HistoryPanelProps) {
             className="fixed inset-0 z-40"
             onClick={() => setIsOpen(false)}
           />
-          <div className="absolute right-0 mt-2 w-96 max-w-[calc(100vw-2rem)] bg-card border rounded-lg shadow-lg z-50 max-h-96 overflow-y-auto">
+          <div className="absolute right-0 mt-2 w-96 max-w-[calc(100vw-2rem)] bg-secondary border rounded-lg shadow-lg z-50 max-h-96 overflow-y-auto">
             <div className="sticky top-0 bg-card border-b p-4 flex items-center justify-between">
               <h3 className="font-semibold flex items-center gap-2">
                 <History className="h-5 w-5" />
